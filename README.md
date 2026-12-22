@@ -2,9 +2,9 @@
 
 <img src="assets/cloud.svg" alt="Pixel cloud" width="120">
 
-<a href="https://github.com/likhithasitadevi">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2600&pause=900&color=39D353&center=true&vCenter=true&width=560&lines=Hi%2C+I%27m+Likhitha;Cloud+Computing+Enthusiast;Linux+%7C+AWS+%7C+React" alt="Typing banner">
-</a>
+<h1>Hi, I'm Likhitha</h1>
+
+<h3>Cloud Computing Enthusiast | Linux | AWS</h3>
 
 <br>
 
