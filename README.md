@@ -40,8 +40,11 @@
 
 | Project | What it does | Built with | Links |
 | --- | --- | --- | --- |
+| **[FileBox](https://github.com/likhithasitadevi/filebox-aws)** | File storage website with user accounts, deployed behind a load balancer with auto scaling. | `Python` `EC2` `S3` `ALB` | |
+| **[File upload and notifications](https://github.com/likhithasitadevi/cfn-file-upload-project)** | Uploads go to a private S3 bucket and trigger an email. Deployed with CloudFormation. | `Flask` `CloudFormation` `S3` `SNS` | |
+| **[CPU alerting](https://github.com/likhithasitadevi/cloudwatch-cpu-alerting)** | Lab that emails an alert when EC2 CPU usage crosses a threshold. | `CloudWatch` `SNS` `EC2` | |
 | **[career-tool](https://github.com/likhithasitadevi/career-tool)** | Pick a target role, tick the skills you have and see what is missing. AI builds a learning roadmap for your gaps and scans your resume PDF for improvements. | `Python` `Streamlit` `Groq API` | [Live demo](https://career-ls.streamlit.app/) |
-| **[weather-forecast-app](https://github.com/likhithasitadevi/weather-forecast-app)** | Search a city for current conditions and the forecast, pulled live from the OpenWeatherMap API. Deployed on Netlify. | `HTML` `CSS` `JavaScript` | [Live demo](https://weather-forecast-212.netlify.app/) |
+| **[weather-forecast-app](https://github.com/likhithasitadevi/weather-forecast-app)** | Search a city for current conditions, pulled live from the OpenWeatherMap API. Deployed on Netlify. | `HTML` `CSS` `JavaScript` | [Live demo](https://weather-forecast-212.netlify.app/) |
 | **[expense-tracker](https://github.com/likhithasitadevi/expense-tracker)** | A React dashboard with balance, income, expenses, savings, a budget tracker and a transactions panel. | `React` `CSS` | [Live demo](https://expense-tracker-212.netlify.app/) |
 | **[static-website](https://github.com/likhithasitadevi/static-website)** | Static website hosted on Amazon S3. | `JavaScript` `AWS S3` | |
 
