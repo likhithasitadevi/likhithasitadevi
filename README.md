@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Hi, I'm Likhitha. Cloud Computing Enthusiast | Linux | AWS" width="100%">
+<img src="assets/binary-heart-banner.svg" alt="Hi, I'm Likhitha. Cloud Computing Enthusiast | Linux | AWS" width="100%">
 
 <br>
 
