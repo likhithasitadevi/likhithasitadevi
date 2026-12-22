@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="assets/cloud.svg" alt="Pixel cloud" width="120">
-
-<h1>Hi, I'm Likhitha</h1>
-
-<h3>Cloud Computing Enthusiast | Linux | AWS</h3>
+<img src="assets/hero.svg" alt="Hi, I'm Likhitha. Cloud Computing Enthusiast | Linux | AWS" width="100%">
 
 <br>
 
